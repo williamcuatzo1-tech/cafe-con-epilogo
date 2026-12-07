@@ -53,3 +53,12 @@ nav[role='navigation'] [aria-current='page'] > span {
 }
 
 [x-cloak] { display: none !important; }
+/* Textos de las paginas legales */
+.legal h2 { @apply mt-10 mb-3 font-display text-2xl font-bold text-cafe-900; }
+.legal h2:first-child { @apply mt-0; }
+.legal h3 { @apply mt-6 mb-2 font-semibold text-cafe-900; }
+.legal p { @apply mb-4 leading-relaxed text-cafe-700; }
+.legal ul { @apply mb-4 list-disc space-y-1.5 pl-6 text-cafe-700; }
+.legal ol { @apply mb-4 list-decimal space-y-1.5 pl-6 text-cafe-700; }
+.legal a { @apply font-semibold text-terracota-600 hover:underline; }
+.legal strong { @apply text-cafe-900; }

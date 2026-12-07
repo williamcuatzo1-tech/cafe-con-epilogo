@@ -26,6 +26,12 @@
                           placeholder="Repítela" required autocomplete="new-password" />
         </div>
 
+        <label class="flex items-start gap-3 text-sm text-cafe-700 cursor-pointer">
+            <input type="checkbox" name="terms" value="1" required @checked(old('terms')) class="mt-0.5 rounded">
+            <span>He leído y acepto el <a href="{{ route('legal', 'aviso-de-privacidad') }}" target="_blank" class="font-semibold text-terracota-600 hover:underline">Aviso de privacidad</a> y los <a href="{{ route('legal', 'terminos-y-condiciones') }}" target="_blank" class="font-semibold text-terracota-600 hover:underline">Términos y condiciones</a>.</span>
+        </label>
+        @error('terms')<p class="-mt-3 text-sm text-red-600">{{ $message }}</p>@enderror
+
         <p class="flex items-center gap-2 text-xs text-cafe-500">
             <x-icon name="shield" class="h-4 w-4 text-salvia-500" /> Tu contraseña se guarda cifrada.
         </p>

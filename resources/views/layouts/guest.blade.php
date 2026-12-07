@@ -80,7 +80,11 @@
                 <div class="rounded-[2rem] border border-crema-200 bg-white/90 backdrop-blur p-8 sm:p-10 shadow-lift">
                     {{ $slot }}
                 </div>
-                <a href="{{ route('catalog') }}" class="mt-6 flex items-center justify-center gap-2 text-sm text-cafe-500 hover:text-terracota-600">
+                <p class="mt-6 text-center text-xs text-cafe-500">
+                    <a href="{{ route('legal', 'aviso-de-privacidad') }}" class="hover:underline">Aviso de privacidad</a> &middot;
+                    <a href="{{ route('legal', 'terminos-y-condiciones') }}" class="hover:underline">Términos y condiciones</a>
+                </p>
+                <a href="{{ route('catalog') }}" class="mt-3 flex items-center justify-center gap-2 text-sm text-cafe-500 hover:text-terracota-600">
                     <x-icon name="arrow-left" class="h-4 w-4" /> Volver al catálogo
                 </a>
             </div>

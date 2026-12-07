@@ -27,6 +27,8 @@ class RegisteredUserController extends Controller
             'password' => ['required', 'confirmed', Rules\Password::defaults()],
         ]);
 
+        $request->validate(['terms' => ['accepted']], ['terms.accepted' => 'Debes aceptar el aviso de privacidad y los términos y condiciones.']);
+
         $user = User::create([
             'name'     => $request->name,
             'email'    => $request->email,
