@@ -1,0 +1,1 @@
+@include('errors.page', ['code' => 419, 'icon' => \App\Support\Icon::svg('hourglass'), 'title' => 'La sesión expiró', 'message' => 'Recarga la página e inténtalo de nuevo.'])

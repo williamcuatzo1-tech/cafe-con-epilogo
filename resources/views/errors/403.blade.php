@@ -1,0 +1,1 @@
+@include('errors.page', ['code' => 403, 'icon' => \App\Support\Icon::svg('lock'), 'title' => 'Acceso restringido', 'message' => 'Esta sección es solo para el administrador de la tienda.'])

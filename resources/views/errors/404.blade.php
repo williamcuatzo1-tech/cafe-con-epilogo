@@ -1,0 +1,1 @@
+@include('errors.page', ['code' => 404, 'icon' => \App\Support\Icon::svg('book-open'), 'title' => 'Página no encontrada', 'message' => 'Parece que esta página se quedó sin epílogo.'])

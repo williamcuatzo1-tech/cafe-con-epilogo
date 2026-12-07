@@ -1,0 +1,55 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+    html { scroll-behavior: smooth; }
+    body {
+        background-image:
+            radial-gradient(circle at 8% 0%, rgba(201, 123, 74, 0.10), transparent 40%),
+            radial-gradient(circle at 92% 18%, rgba(138, 154, 91, 0.10), transparent 35%);
+        background-attachment: fixed;
+    }
+    ::selection { background: #EBC3A6; color: #3E2A1E; }
+    h1, h2, h3 { letter-spacing: -0.01em; }
+
+    /* Campos de formulario en todo el sistema */
+    [type='text'], [type='email'], [type='password'], [type='number'],
+    [type='tel'], [type='search'], select, textarea {
+        @apply rounded-xl border-crema-200 bg-white shadow-sm transition focus:border-terracota focus:ring-terracota;
+    }
+    [type='checkbox'], [type='radio'] {
+        @apply text-terracota focus:ring-terracota;
+    }
+
+    /* Tablas en todo el sistema */
+    table thead th {
+        @apply text-[11px] uppercase tracking-wider font-semibold text-cafe-500;
+    }
+    table tbody tr { @apply transition-colors; }
+}
+
+@layer components {
+    .btn-primary {
+        @apply inline-flex items-center justify-center gap-2 rounded-full bg-terracota px-6 py-2.5 font-semibold text-white shadow-soft transition hover:-translate-y-0.5 hover:bg-terracota-600 active:translate-y-0;
+    }
+    .btn-secondary {
+        @apply inline-flex items-center justify-center gap-2 rounded-full border border-cafe-300 bg-white px-6 py-2.5 font-semibold text-cafe-700 transition hover:bg-crema-100;
+    }
+    .card {
+        @apply rounded-3xl border border-crema-200 bg-white shadow-soft;
+    }
+}
+
+/* Todas las tarjetas blancas con sombra suave */
+.bg-white.border-crema-200 { box-shadow: 0 2px 14px -4px rgba(62, 42, 30, 0.10); }
+
+/* Paginacion con los colores de la tienda */
+nav[role='navigation'] a,
+nav[role='navigation'] span > span { border-color: #EADFCF !important; color: #6F4E37 !important; }
+nav[role='navigation'] a:hover { background-color: #F5EFE6 !important; }
+nav[role='navigation'] [aria-current='page'] > span {
+    background-color: #3E2A1E !important; color: #FBF7F1 !important; border-color: #3E2A1E !important;
+}
+
+[x-cloak] { display: none !important; }
